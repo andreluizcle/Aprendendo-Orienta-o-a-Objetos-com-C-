@@ -1,0 +1,14 @@
+C:\Users\André\Documents\C# Console\PrimeiroProjetoNoConsolezin\PrimeiroProjetoNoConsolezin\bin\Debug\net7.0\PrimeiroProjetoNoConsolezin.exe
+C:\Users\André\Documents\C# Console\PrimeiroProjetoNoConsolezin\PrimeiroProjetoNoConsolezin\bin\Debug\net7.0\PrimeiroProjetoNoConsolezin.deps.json
+C:\Users\André\Documents\C# Console\PrimeiroProjetoNoConsolezin\PrimeiroProjetoNoConsolezin\bin\Debug\net7.0\PrimeiroProjetoNoConsolezin.runtimeconfig.json
+C:\Users\André\Documents\C# Console\PrimeiroProjetoNoConsolezin\PrimeiroProjetoNoConsolezin\bin\Debug\net7.0\PrimeiroProjetoNoConsolezin.dll
+C:\Users\André\Documents\C# Console\PrimeiroProjetoNoConsolezin\PrimeiroProjetoNoConsolezin\bin\Debug\net7.0\PrimeiroProjetoNoConsolezin.pdb
+C:\Users\André\Documents\C# Console\PrimeiroProjetoNoConsolezin\PrimeiroProjetoNoConsolezin\obj\Debug\net7.0\PrimeiroProjetoNoConsolezin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\André\Documents\C# Console\PrimeiroProjetoNoConsolezin\PrimeiroProjetoNoConsolezin\obj\Debug\net7.0\PrimeiroProjetoNoConsolezin.AssemblyInfoInputs.cache
+C:\Users\André\Documents\C# Console\PrimeiroProjetoNoConsolezin\PrimeiroProjetoNoConsolezin\obj\Debug\net7.0\PrimeiroProjetoNoConsolezin.AssemblyInfo.cs
+C:\Users\André\Documents\C# Console\PrimeiroProjetoNoConsolezin\PrimeiroProjetoNoConsolezin\obj\Debug\net7.0\PrimeiroProjetoNoConsolezin.csproj.CoreCompileInputs.cache
+C:\Users\André\Documents\C# Console\PrimeiroProjetoNoConsolezin\PrimeiroProjetoNoConsolezin\obj\Debug\net7.0\PrimeiroProjetoNoConsolezin.dll
+C:\Users\André\Documents\C# Console\PrimeiroProjetoNoConsolezin\PrimeiroProjetoNoConsolezin\obj\Debug\net7.0\refint\PrimeiroProjetoNoConsolezin.dll
+C:\Users\André\Documents\C# Console\PrimeiroProjetoNoConsolezin\PrimeiroProjetoNoConsolezin\obj\Debug\net7.0\PrimeiroProjetoNoConsolezin.pdb
+C:\Users\André\Documents\C# Console\PrimeiroProjetoNoConsolezin\PrimeiroProjetoNoConsolezin\obj\Debug\net7.0\PrimeiroProjetoNoConsolezin.genruntimeconfig.cache
+C:\Users\André\Documents\C# Console\PrimeiroProjetoNoConsolezin\PrimeiroProjetoNoConsolezin\obj\Debug\net7.0\ref\PrimeiroProjetoNoConsolezin.dll

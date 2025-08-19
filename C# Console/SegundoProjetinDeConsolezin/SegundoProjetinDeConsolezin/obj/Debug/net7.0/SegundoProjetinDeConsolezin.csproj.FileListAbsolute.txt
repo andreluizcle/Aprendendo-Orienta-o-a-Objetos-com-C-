@@ -1,0 +1,42 @@
+C:\Users\André\Documents\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\bin\Debug\net7.0\SegundoProjetinDeConsolezin.exe
+C:\Users\André\Documents\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\bin\Debug\net7.0\SegundoProjetinDeConsolezin.deps.json
+C:\Users\André\Documents\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\bin\Debug\net7.0\SegundoProjetinDeConsolezin.runtimeconfig.json
+C:\Users\André\Documents\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\bin\Debug\net7.0\SegundoProjetinDeConsolezin.dll
+C:\Users\André\Documents\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\bin\Debug\net7.0\SegundoProjetinDeConsolezin.pdb
+C:\Users\André\Documents\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\André\Documents\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.AssemblyInfoInputs.cache
+C:\Users\André\Documents\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.AssemblyInfo.cs
+C:\Users\André\Documents\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.csproj.CoreCompileInputs.cache
+C:\Users\André\Documents\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.dll
+C:\Users\André\Documents\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\refint\SegundoProjetinDeConsolezin.dll
+C:\Users\André\Documents\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.pdb
+C:\Users\André\Documents\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.genruntimeconfig.cache
+C:\Users\André\Documents\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\ref\SegundoProjetinDeConsolezin.dll
+C:\Users\andre\OneDrive\Documentos\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\bin\Debug\net7.0\SegundoProjetinDeConsolezin.exe
+C:\Users\andre\OneDrive\Documentos\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\bin\Debug\net7.0\SegundoProjetinDeConsolezin.deps.json
+C:\Users\andre\OneDrive\Documentos\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\bin\Debug\net7.0\SegundoProjetinDeConsolezin.runtimeconfig.json
+C:\Users\andre\OneDrive\Documentos\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\bin\Debug\net7.0\SegundoProjetinDeConsolezin.dll
+C:\Users\andre\OneDrive\Documentos\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\bin\Debug\net7.0\SegundoProjetinDeConsolezin.pdb
+C:\Users\andre\OneDrive\Documentos\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\OneDrive\Documentos\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.AssemblyInfoInputs.cache
+C:\Users\andre\OneDrive\Documentos\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.AssemblyInfo.cs
+C:\Users\andre\OneDrive\Documentos\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.csproj.CoreCompileInputs.cache
+C:\Users\andre\OneDrive\Documentos\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.dll
+C:\Users\andre\OneDrive\Documentos\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\refint\SegundoProjetinDeConsolezin.dll
+C:\Users\andre\OneDrive\Documentos\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.pdb
+C:\Users\andre\OneDrive\Documentos\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.genruntimeconfig.cache
+C:\Users\andre\OneDrive\Documentos\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\ref\SegundoProjetinDeConsolezin.dll
+D:\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\bin\Debug\net7.0\SegundoProjetinDeConsolezin.exe
+D:\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\bin\Debug\net7.0\SegundoProjetinDeConsolezin.deps.json
+D:\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\bin\Debug\net7.0\SegundoProjetinDeConsolezin.runtimeconfig.json
+D:\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\bin\Debug\net7.0\SegundoProjetinDeConsolezin.dll
+D:\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\bin\Debug\net7.0\SegundoProjetinDeConsolezin.pdb
+D:\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.AssemblyInfoInputs.cache
+D:\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.AssemblyInfo.cs
+D:\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.csproj.CoreCompileInputs.cache
+D:\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.dll
+D:\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\refint\SegundoProjetinDeConsolezin.dll
+D:\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.pdb
+D:\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\SegundoProjetinDeConsolezin.genruntimeconfig.cache
+D:\Visual Studio 2022\C# Console\SegundoProjetinDeConsolezin\SegundoProjetinDeConsolezin\obj\Debug\net7.0\ref\SegundoProjetinDeConsolezin.dll
